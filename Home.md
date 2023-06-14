@@ -13,3 +13,6 @@ docker push kcchiuf/pinot:t1
 git checkout -b 0.12.0-kc origin/release-0.12.0-rc
 
 docker run -it -p 9000:9000 pinot:release-0.12.0-rc
+
+dockerhub
+docker login -u kcchiuf
